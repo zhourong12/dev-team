@@ -1,0 +1,14 @@
+.label {
+  display: block;
+  margin-bottom: 16rpx;
+  color: #6b6889;
+}
+.input {
+  background: #f0eeff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 40rpx;
+}
+.full {
+  width: 100%;
+}

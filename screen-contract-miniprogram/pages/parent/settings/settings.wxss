@@ -1,0 +1,34 @@
+.h1 {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 24rpx;
+}
+.tip {
+  display: block;
+  margin-top: 16rpx;
+  color: #6b6889;
+  font-size: 24rpx;
+}
+.themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+.theme {
+  padding: 16rpx 28rpx;
+  border-radius: 16rpx;
+  background: #f0eeff;
+  border: 2rpx solid transparent;
+}
+.theme.on {
+  border-color: #5b4fff;
+  background: #e8e4ff;
+  font-weight: 600;
+}
+.full {
+  width: calc(100% - 48rpx);
+  margin: 0 24rpx;
+}
+.pad {
+  margin-top: 32rpx;
+}

@@ -1,0 +1,40 @@
+.h1 {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+.tip {
+  color: #6b6889;
+  font-size: 24rpx;
+  margin-bottom: 32rpx;
+  display: block;
+}
+.big {
+  font-size: 72rpx;
+  font-weight: 800;
+  text-align: center;
+  color: #5b4fff;
+  margin: 32rpx 0;
+}
+.full {
+  width: 100%;
+}
+.foot {
+  padding: 24rpx;
+}
+.btn-ghost {
+  background: transparent;
+  color: #8886a5;
+}
+.foot {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding: 24rpx;
+}
+.btn-secondary {
+  background: #fff;
+  color: #5b4fff;
+  border: 2rpx solid #cfc8ff;
+  border-radius: 999rpx;
+}

@@ -1,0 +1,39 @@
+.wrap {
+  padding: 48rpx 0 120rpx;
+}
+.hero {
+  text-align: center;
+}
+.title {
+  display: block;
+  font-size: 44rpx;
+  font-weight: 700;
+  margin-bottom: 16rpx;
+}
+.sub {
+  display: block;
+  color: #6b6889;
+  font-size: 26rpx;
+  line-height: 1.5;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+  padding: 0 48rpx;
+  margin-top: 48rpx;
+}
+.btn-outline {
+  background: #fff;
+  color: #5b4fff;
+  border: 2rpx solid #5b4fff;
+  border-radius: 999rpx;
+  padding: 24rpx;
+}
+.quick {
+  margin-top: 32rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  align-items: center;
+}

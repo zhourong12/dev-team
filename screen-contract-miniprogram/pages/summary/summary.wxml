@@ -1,0 +1,23 @@
+<view class="card">
+  <text class="h1">今日已用 / 上限</text>
+  <view class="row big">{{usedText}} / {{limitText}}</view>
+  <text class="tip" wx:if="{{underLimit}}">未超过今日约定上限</text>
+  <text class="tip warn" wx:else>已超过约定上限，可与孩子沟通调整</text>
+</view>
+<view class="card" wx:if="{{sealEligible}}">
+  <text class="seal">今日可盖「说到做到」电子章</text>
+</view>
+<view class="card" wx:else>
+  <text class="tip">盖印条件：有已结束计时且总时长未超上限</text>
+</view>
+<view class="card">
+  <text class="h1">会话列表</text>
+  <view wx:if="{{!sessions.length}}" class="tip">暂无记录</view>
+  <block wx:for="{{sessions}}" wx:key="id">
+    <view class="item">
+      <text class="name">{{item.childNickname}}</text>
+      <text class="meta">{{item.status}} · {{item.durationText}} · {{item.startedAt}}</text>
+    </view>
+  </block>
+</view>
+<button class="btn-more" bindtap="goHistory">查看历史与统计</button>

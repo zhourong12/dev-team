@@ -1,0 +1,15 @@
+<view class="card" wx:if="{{!running}}">
+  <text class="h1">还没有进行中的计时</text>
+  <text class="tip">开始后会按契约累计今日娱乐时长</text>
+  <button class="btn-primary full" bindtap="onStart" loading="{{loading}}">开始计时</button>
+</view>
+<view class="card" wx:else>
+  <text class="h1">进行中</text>
+  <view class="big">{{elapsedText}}</view>
+  <button class="btn-primary full" bindtap="onEnd" loading="{{loading}}">结束并保存</button>
+</view>
+<view class="foot">
+  <button class="btn-secondary" bindtap="goSummary">今日汇总</button>
+  <button class="btn-secondary" bindtap="goHistory">历史与统计</button>
+  <button class="btn-ghost" bindtap="logout">退出登录</button>
+</view>

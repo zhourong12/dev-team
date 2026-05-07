@@ -1,0 +1,5 @@
+<view class="card">
+  <text class="label">家长昵称（孩子端会显示）</text>
+  <input class="input" placeholder="例如：超人爸爸" model:value="{{nickname}}" />
+  <button class="btn-primary full" bindtap="submit" loading="{{loading}}">创建家庭并获取邀请码</button>
+</view>

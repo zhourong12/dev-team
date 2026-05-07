@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:scdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwt:
+    secret: "dev-only-change-in-production-min-32-chars!!"
+    expiration-ms: 2592000000
+  wechat:
+    # 同时填写 app-id 与 secret 时，后端会调用微信 jscode2session；留空则使用本地 MOCK openid（仅开发）
+    app-id: ${WECHAT_APPID:}
+    secret: ${WECHAT_SECRET:}

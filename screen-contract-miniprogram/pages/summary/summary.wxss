@@ -1,0 +1,46 @@
+.h1 {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+.row {
+  font-size: 28rpx;
+}
+.big {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #5b4fff;
+  margin: 16rpx 0;
+}
+.tip {
+  color: #6b6889;
+  font-size: 24rpx;
+}
+.tip.warn {
+  color: #c45c26;
+}
+.seal {
+  font-weight: 700;
+  color: #2d8a4e;
+  font-size: 30rpx;
+}
+.item {
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #ece9ff;
+}
+.name {
+  font-weight: 600;
+  display: block;
+}
+.meta {
+  color: #6b6889;
+  font-size: 24rpx;
+}
+.btn-more {
+  margin: 24rpx;
+  background: #fff;
+  color: #5b4fff;
+  border: 2rpx solid #cfc8ff;
+  border-radius: 999rpx;
+  font-size: 28rpx;
+}

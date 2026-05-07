@@ -1,0 +1,7 @@
+<view class="card">
+  <text class="label">6 位家庭码（请家长告诉你）</text>
+  <input class="input" type="number" maxlength="6" placeholder="例如：123456" model:value="{{joinCode}}" />
+  <text class="label">你的昵称</text>
+  <input class="input" placeholder="例如：小明" model:value="{{nickname}}" />
+  <button class="btn-primary full" bindtap="submit" loading="{{loading}}">加入并开始</button>
+</view>

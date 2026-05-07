@@ -1,0 +1,14 @@
+<view class="wrap">
+  <view class="hero card">
+    <text class="title">屏幕时间契约</text>
+    <text class="sub">约定娱乐时长，盖一枚「说到做到」的电子章</text>
+  </view>
+  <view class="actions">
+    <button class="btn-primary" bindtap="goParent">我是家长</button>
+    <button class="btn-outline" bindtap="goChild">我是孩子</button>
+  </view>
+  <view wx:if="{{hasToken}}" class="card quick">
+    <text>检测到已登录，可直接进入</text>
+    <button size="mini" bindtap="goResume">进入主页</button>
+  </view>
+</view>

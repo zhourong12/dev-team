@@ -1,0 +1,25 @@
+<view class="tabs">
+  <view class="tab {{tab==='daily'?'on':''}}" data-tab="daily" bindtap="switchTab">每日统计</view>
+  <view class="tab {{tab==='contract'?'on':''}}" data-tab="contract" bindtap="switchTab">契约变更记录</view>
+</view>
+
+<view wx:if="{{tab==='daily'}}" class="card">
+  <text class="hint">按东八区自然日汇总；「是否未超上限」按当前契约上限回看（历史若改过上限会有误差）。</text>
+  <block wx:for="{{daily}}" wx:key="date">
+    <view class="row">
+      <text class="d">{{item.date}}</text>
+      <text class="u">已用 {{item.usedText}}</text>
+      <text class="tag {{item.underLimit?'ok':'over'}}">{{item.underLimit?'未超':'超了'}}</text>
+    </view>
+  </block>
+</view>
+
+<view wx:if="{{tab==='contract'}}" class="card">
+  <block wx:for="{{contractLog}}" wx:key="id">
+    <view class="clog">
+      <text class="t">{{item.timeText}}</text>
+      <text class="b">{{item.operatorNickname}} · {{item.reason}}</text>
+      <text class="b">上限 {{item.dailyLimitMinutes}} 分钟 · 主题 {{item.stickerThemeId}}</text>
+    </view>
+  </block>
+</view>

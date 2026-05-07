@@ -1,0 +1,21 @@
+page {
+  background: #f4f2ff;
+  color: #2d2a44;
+  font-size: 28rpx;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6c63ff, #9b8cff);
+  color: #fff;
+  border-radius: 999rpx;
+  padding: 24rpx 48rpx;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 8rpx 32rpx rgba(91, 79, 255, 0.12);
+}

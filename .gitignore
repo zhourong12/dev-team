@@ -1,0 +1,21 @@
+# Maven / Java
+screen-contract-api/target/
+*.class
+*.jar
+*.war
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if added later)
+node_modules/
+
+# Logs
+*.log
